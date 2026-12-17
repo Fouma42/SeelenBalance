@@ -32,26 +32,20 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.start img {
-  /*filter: blur(1.5px);*/
-  padding: 15px;
-  background: radial-gradient(circle at 30% 30%,
-      #ffffff 0%,
-      /* Der gleißende Lichtpunkt (Hotspot) */
-      rgb(253, 253, 137) 20%,
-      /* Helleres, strahlendes Gelb */
-      rgb(226, 226, 202) 55%,
-      /* Dein Original-Gelb */
-      hwb(195 73% 3%) 100%
-      /* Deine Hintergrundfarbe */
-    );
-
+.start {
+  padding: clamp(0.75rem, 3vw, 2rem);
+  text-align: center;
 }
 
-
-
-
-
+.start .headderimg {
+  width: min(100%, 1200px);
+  height: auto;
+  margin-inline: auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: clamp(18px, 3vw, 32px);
+  box-shadow: 0 18px 50px rgba(45, 42, 49, 0.18);
+}
 
 body.menu-open {
   overflow: hidden;
